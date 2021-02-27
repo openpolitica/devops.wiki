@@ -41,7 +41,7 @@ puedan conectarse a las aplicaciones desde afuera
 
 ### `prepare-nginx.sh ROOT_DIRECTORY SERVICES_DIRECTORY_NAME` 
 Emplea un repositorio abierto https://github.com/kassambara/nginx-multiple-https-websites-on-one-server.git para el despliegue de servicios web alojados en otros contenedores a través de nginx.
-**Require:** `docker` y `docker-compose` instalados a través de
+**Requiere:** `docker` y `docker-compose` instalados a través de
 `install-docker.sh`.
 **Variables:**
 - `ROOT_DIRECTORY`: carpeta base donde se despliega la aplicación. Por defecto es: `$HOME`
@@ -59,7 +59,7 @@ Despliega los servicios del backend en contenedores, tanto la aplicación desde
 el repositorio https://github.com/openpolitica/open-politica-backend.git , así
 como la base de datos mysql donde se alojan los datos.
 
-**Require:**
+**Requiere:**
 - `docker` y `docker-compose` instalados a través de
 `install-docker.sh`
 - Proxy reverso `nginx` y la red externa `nginx-proxy` creada por `prepare-nginx.sh`.
@@ -75,7 +75,7 @@ como la base de datos mysql donde se alojan los datos.
 Actualiza la base de datos empleando el script alojado dentro del repositorio de backend:
 `$SERVICES_DIRECTORY/open-politica-backend/src/dbtool/reset_mysql.sh`.
 
-**Require:**
+**Requiere:**
 - `java` para la conversión del tipo de base datos, instalado a través de l script `install-java.sh`.
 - `mysql-client` para comunicarse con la base de datos, instalado a través del
     script `install-mysql-client`.
